@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tomás Solutions — Herrajes, Mecanismos y Soluciones para el Mueble Tapizado</title>
+<meta name="description" content="Tomás Solutions SL · Yecla (Murcia). Herrajes, mecanismos relax, sistemas sofá cama, pies y suministros para tapicería y descanso. Más de 4.500 m² al servicio del mueble tapizado.">
+<meta property="og:title" content="Tomás Solutions — Ingeniería para el confort">
+<meta property="og:description" content="Herrajes, mecanismos y soluciones para el mueble tapizado y el descanso. Yecla (Murcia), España.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+</head>
+<body>
+
+<!-- ======================= NAV ======================= -->
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#top" aria-label="Tomás Solutions — inicio">
+    <svg class="nav__mark" viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M11 15 h18 M20 15 v13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <span>Tomás<em>Solutions</em></span>
+  </a>
+  <nav class="nav__links" aria-label="principal">
+    <a href="#empresa" data-i18n="nav_company">Empresa</a>
+    <a href="#productos" data-i18n="nav_products">Productos</a>
+    <a href="#proceso" data-i18n="nav_process">Cómo trabajamos</a>
+    <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+  </nav>
+  <div class="nav__actions">
+    <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+      <span class="lang-toggle__opt is-active" data-lang="es">ES</span>
+      <span class="lang-toggle__divider">/</span>
+      <span class="lang-toggle__opt" data-lang="en">EN</span>
+    </button>
+    <a class="btn btn--solid nav__cta" href="https://www.tomas-solutions.com/catalogos" target="_blank" rel="noopener" data-i18n="nav_catalog">Catálogo</a>
+    <button class="nav__burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="#empresa" data-i18n="nav_company">Empresa</a>
+  <a href="#productos" data-i18n="nav_products">Productos</a>
+  <a href="#proceso" data-i18n="nav_process">Cómo trabajamos</a>
+  <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+  <a href="https://www.tomas-solutions.com/catalogos" target="_blank" rel="noopener" data-i18n="nav_catalog">Catálogo</a>
+</div>
+
+<main id="top">
+
+<!-- ======================= HERO ======================= -->
+<section class="hero">
+  <div class="hero__grid-bg" aria-hidden="true"></div>
+  <p class="hero__watermark" aria-hidden="true">TOMÁS</p>
+
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="hero__kicker reveal">
+        <span class="tick"></span>
+        <span data-i18n="hero_kicker">Yecla · Murcia · España — desde el corazón del mueble</span>
+      </p>
+      <h1 class="hero__title">
+        <span class="hero__line"><span data-i18n="hero_t1">Ingeniería</span></span>
+        <span class="hero__line"><em data-i18n="hero_t2">invisible.</em></span>
+        <span class="hero__line"><span data-i18n="hero_t3">Confort</span></span>
+        <span class="hero__line"><em data-i18n="hero_t4">absoluto.</em></span>
+      </h1>
+      <p class="hero__sub reveal" data-i18n="hero_sub">
+        Herrajes, mecanismos y soluciones para el mueble tapizado y el descanso.
+        Cada sofá que se reclina, cada cama que se eleva, esconde piezas que
+        tienen que funcionar millones de veces. Nosotros las suministramos.
+      </p>
+      <div class="hero__cta reveal">
+        <a class="btn btn--solid" href="#productos" data-i18n="hero_cta1">Ver productos</a>
+        <a class="btn btn--ghost" href="#contacto" data-i18n="hero_cta2">Hablar con un técnico</a>
+      </div>
+    </div>
+
+    <!-- Scroll-driven blueprint: a recliner mechanism that articulates as you scroll -->
+    <figure class="hero__blueprint" aria-label="Plano técnico animado de un mecanismo relax">
+      <svg id="mech" viewBox="0 0 560 520" fill="none">
+        <!-- blueprint grid frame -->
+        <g class="bp-frame" stroke="currentColor" opacity=".25">
+          <rect x="14" y="14" width="532" height="492" stroke-width="1"/>
+          <path d="M14 66 H546 M14 454 H546 M66 14 V506 M494 14 V506" stroke-width="1" stroke-dasharray="2 6"/>
+        </g>
+        <g class="bp-corner-text" font-family="Space Mono, monospace" font-size="11" fill="currentColor" opacity=".55">
+          <text x="26" y="42">TS-RELAX/09</text>
+          <text x="26" y="486">ESC 1:8</text>
+          <text x="440" y="42" id="bpAngle">θ 96.0°</text>
+          <text x="452" y="486">YECLA · ES</text>
+        </g>
+
+        <!-- floor line -->
+        <path class="draw" d="M60 430 H500" stroke="currentColor" stroke-width="1.5" opacity=".5"/>
+        <path class="draw" d="M80 430 l-12 14 M130 430 l-12 14 M180 430 l-12 14 M230 430 l-12 14 M280 430 l-12 14 M330 430 l-12 14 M380 430 l-12 14 M430 430 l-12 14 M480 430 l-12 14" stroke="currentColor" stroke-width="1" opacity=".3"/>
+
+        <!-- legs -->
+        <g class="draw" stroke="currentColor" stroke-width="2.5">
+          <path d="M150 430 v-52 M400 430 v-52"/>
+          <path d="M138 430 h24 M388 430 h24" stroke-width="1.5"/>
+        </g>
+
+        <!-- seat base -->
+        <g class="draw" stroke="currentColor" stroke-width="2.5">
+          <path d="M118 378 H432"/>
+          <path d="M118 378 v-34 h84 M432 378 v-34 h-84" />
+          <path d="M202 344 q78 -22 146 0" stroke-width="2"/>
+        </g>
+
+        <!-- BACKREST: rotates around pivot (410,352) -->
+        <g id="backrest">
+          <g class="draw" stroke="currentColor" stroke-width="2.5">
+            <path d="M410 352 L438 170"/>
+            <path d="M438 170 q26 -10 30 18 L448 366" stroke-width="2"/>
+            <path d="M420 300 q22 6 34 2" stroke-width="1.5" opacity=".6"/>
+            <path d="M415 250 q20 6 40 0" stroke-width="1.5" opacity=".6"/>
+          </g>
+          <!-- HEADREST: nested pivot -->
+          <g id="headrest">
+            <path class="draw" d="M438 170 L432 118 q0 -14 16 -14 q16 0 18 16 L468 188" stroke="currentColor" stroke-width="2.5"/>
+          </g>
+        </g>
+
+        <!-- FOOTREST: rotates around pivot (140,360) -->
+        <g id="footrest">
+          <g class="draw" stroke="currentColor" stroke-width="2.5">
+            <path d="M140 360 L52 396"/>
+            <path d="M52 396 l-8 -26 84 -34" stroke-width="2"/>
+            <path d="M96 380 l-6 -18" stroke-width="1.5" opacity=".6"/>
+          </g>
+        </g>
+
+        <!-- linkage bars (under seat) -->
+        <g class="draw" stroke="currentColor" stroke-width="1.75" opacity=".85">
+          <path id="link1" d="M160 402 L250 386"/>
+          <path id="link2" d="M250 386 L340 404"/>
+          <path d="M340 404 L402 386"/>
+        </g>
+
+        <!-- pivots -->
+        <g class="bp-pivot" fill="none" stroke="currentColor" stroke-width="1.75">
+          <circle cx="410" cy="352" r="7"/><circle cx="410" cy="352" r="2" fill="currentColor"/>
+          <circle cx="140" cy="360" r="7"/><circle cx="140" cy="360" r="2" fill="currentColor"/>
+          <circle cx="250" cy="386" r="5"/><circle cx="250" cy="386" r="1.6" fill="currentColor"/>
+        </g>
+
+        <!-- dimension lines -->
+        <g class="bp-dim" stroke="currentColor" stroke-width="1" opacity=".5" font-family="Space Mono, monospace" font-size="11">
+          <path d="M118 458 H432 M118 450 v16 M432 450 v16"/>
+          <text x="252" y="474" fill="currentColor" stroke="none">Ø 314</text>
+          <path d="M520 170 V352 M512 170 h16 M512 352 h16"/>
+          <text x="500" y="268" fill="currentColor" stroke="none" transform="rotate(90 508 264)">182</text>
+        </g>
+      </svg>
+      <figcaption class="hero__bp-caption">
+        <span class="mono" data-i18n="bp_caption">Fig. 01 — Mecanismo relax · desplázate para articular</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <a class="hero__scroll" href="#marquee" aria-label="Bajar">
+    <span class="hero__scroll-line"></span>
+  </a>
+</section>
+
+<!-- ======================= MARQUEE ======================= -->
+<div class="marquee" id="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Mecanismos Relax</span><i>✦</i><span>Cabezales</span><i>✦</i><span>Sofá Cama</span><i>✦</i><span>Pies &amp; Patas</span><i>✦</i><span>Herrajes</span><i>✦</i><span>Mesas Elevadoras</span><i>✦</i><span>Tapicería</span><i>✦</i><span>Descanso</span><i>✦</i>
+    <span>Mecanismos Relax</span><i>✦</i><span>Cabezales</span><i>✦</i><span>Sofá Cama</span><i>✦</i><span>Pies &amp; Patas</span><i>✦</i><span>Herrajes</span><i>✦</i><span>Mesas Elevadoras</span><i>✦</i><span>Tapicería</span><i>✦</i><span>Descanso</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ======================= EMPRESA ======================= -->
+<section class="section section--light" id="empresa">
+  <div class="container">
+    <p class="section__label mono reveal"><span data-i18n="about_label">01 — La empresa</span></p>
+    <h2 class="statement reveal-lines">
+      <span data-i18n="about_s1">De una ferretería de barrio</span>
+      <span data-i18n="about_s2">al socio técnico del</span>
+      <span><em data-i18n="about_s3">mueble tapizado español.</em></span>
+    </h2>
+    <div class="about__cols">
+      <p class="reveal" data-i18n="about_p1">
+        Lo que empezó como Ferretería Tomás — un pequeño negocio de ferretería
+        doméstica y bricolaje — creció a base de dedicación, constancia e
+        ingenio hasta convertirse en Tomás Solutions SL: referencia en
+        soluciones para el mueble tapizado y el descanso del hogar.
+      </p>
+      <p class="reveal" data-i18n="about_p2">
+        Desde Yecla (Murcia), epicentro del mueble en España, damos servicio a
+        fabricantes, tapiceros y particulares con stock real, asesoramiento
+        técnico y un catálogo en constante evolución: mecanismos, herrajes,
+        pies y suministros seleccionados pieza a pieza.
+      </p>
+    </div>
+
+    <div class="stats">
+      <div class="stat reveal">
+        <p class="stat__num"><span class="count" data-count="4500">0</span><span class="stat__unit">m²</span></p>
+        <p class="stat__label" data-i18n="stat1">de instalaciones en Yecla: almacén, tienda y oficinas</p>
+      </div>
+      <div class="stat reveal">
+        <p class="stat__num"><span class="count" data-count="8">0</span><span class="stat__unit">&nbsp;</span></p>
+        <p class="stat__label" data-i18n="stat2">familias de producto para tapizado y descanso</p>
+      </div>
+      <div class="stat reveal">
+        <p class="stat__num"><span class="count" data-count="1">0</span><span class="stat__unit">&nbsp;</span></p>
+        <p class="stat__label" data-i18n="stat3">obsesión: que cada mecanismo funcione siempre</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PRODUCTOS ======================= -->
+<section class="section section--dark" id="productos">
+  <div class="container">
+    <p class="section__label mono reveal"><span data-i18n="prod_label">02 — Productos</span></p>
+    <div class="section__head">
+      <h2 class="section__title reveal" data-i18n="prod_title">Ocho familias.<br>Un solo estándar.</h2>
+      <p class="section__intro reveal" data-i18n="prod_intro">
+        Todo lo que un sofá, un sillón o una cama necesitan por dentro
+        para funcionar por fuera.
+      </p>
+    </div>
+
+    <div class="cards">
+      <a class="card reveal" href="https://www.tomas-solutions.com" target="_blank" rel="noopener">
+        <span class="card__num mono">01</span>
+        <svg class="card__icon" viewBox="0 0 48 48"><path d="M8 34 V22 q0-4 4-4 h2 v-6 q0-4 4-4 h16 q4 0 4 4 v6 h2 q4 0 4 4 v12 M8 34 h36 M12 34 v6 M40 34 v6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M30 8 l8 -6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <h3 data-i18n="c1_t">Mecanismos Relax</h3>
+        <p data-i18n="c1_p">Manuales y eléctricos. Apertura suave, cierre seguro y miles de ciclos garantizados.</p>
+        <span class="card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="card reveal" href="https://www.tomas-solutions.com" target="_blank" rel="noopener">
+        <span class="card__num mono">02</span>
+        <svg class="card__icon" viewBox="0 0 48 48"><path d="M14 40 V20 M14 20 Q14 12 22 12 h6 q8 0 8 8 l-2 20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="14" cy="20" r="3" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        <h3 data-i18n="c2_t">Mecanismos de Cabezal</h3>
+        <p data-i18n="c2_p">Multiposición y ergonómicos: el cuello siempre apoyado, en el ángulo exacto.</p>
+        <span class="card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="card reveal" href="https://www.tomas-solutions.com" target="_blank" rel="noopener">
+        <span class="card__num mono">03</span>
+        <svg class="card__icon" viewBox="0 0 48 48"><path d="M6 30 h36 M6 30 v8 M42 30 v8 M10 30 v-8 h28 v8 M18 22 v-8 h20 v8" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3 data-i18n="c3_t">Sistemas Sofá Cama</h3>
+        <p data-i18n="c3_p">De sofá a cama en un gesto. Estructuras plegables robustas y silenciosas.</p>
+        <span class="card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="card reveal" href="https://www.tomas-solutions.com" target="_blank" rel="noopener">
+        <span class="card__num mono">04</span>
+        <svg class="card__icon" viewBox="0 0 48 48"><path d="M10 10 h28 M14 10 l2 28 M34 10 l-2 28 M12 38 h8 M28 38 h8" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+        <h3 data-i18n="c4_t">Pies &amp; Patas</h3>
+        <p data-i18n="c4_p">Metal, madera y ABS. El detalle que firma el diseño de cada mueble.</p>
+        <span class="card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="card reveal" href="https://www.tomas-solutions.com" target="_blank" rel="noopener">
+        <span class="card__num mono">05</span>
+        <svg class="card__icon" viewBox="0 0 48 48"><circle cx="24" cy="24" r="7" stroke="currentColor" stroke-width="2" fill="none"/><path d="M24 6 v6 M24 36 v6 M6 24 h6 M36 24 h6 M11 11 l4 4 M33 33 l4 4 M37 11 l-4 4 M15 33 l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <h3 data-i18n="c5_t">Herrajes para Mueble</h3>
+        <p data-i18n="c5_p">Uniones, anclajes y conectores que no se ven — y por eso no pueden fallar.</p>
+        <span class="card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="card reveal" href="https://www.tomas-solutions.com" target="_blank" rel="noopener">
+        <span class="card__num mono">06</span>
+        <svg class="card__icon" viewBox="0 0 48 48"><path d="M8 14 h32 M8 14 v-4 h32 v4 M16 14 l-4 12 h24 l-4 -12 M12 26 v12 M36 26 v12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3 data-i18n="c6_t">Mesas Elevadoras</h3>
+        <p data-i18n="c6_p">Sistemas de elevación para mesas de centro que se convierten en escritorio o comedor.</p>
+        <span class="card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="card reveal" href="https://www.tomas-solutions.com" target="_blank" rel="noopener">
+        <span class="card__num mono">07</span>
+        <svg class="card__icon" viewBox="0 0 48 48"><path d="M10 38 L26 10 l6 4 -16 28 z M26 10 l4 -4 6 4 -4 4" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/></svg>
+        <h3 data-i18n="c7_t">Suministros de Tapicería</h3>
+        <p data-i18n="c7_p">Grapas, herramientas, adhesivos y consumibles para el taller del tapicero.</p>
+        <span class="card__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="card reveal" href="https://www.tomas-solutions.com" target="_blank" rel="noopener">
+        <span class="card__num mono">08</span>
+        <svg class="card__icon" viewBox="0 0 48 48"><path d="M6 34 V22 q0-3 3-3 h30 q3 0 3 3 v12 M6 34 h36 M6 34 v4 M42 34 v4 M10 19 v-5 q0-3 3-3 h22 q3 0 3 3 v5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+        <h3 data-i18n="c8_t">Descanso</h3>
+        <p data-i18n="c8_p">Herrajes y estructuras para somieres y camas: la base de un buen sueño.</p>
+        <span class="card__arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PROCESO ======================= -->
+<section class="section section--light" id="proceso">
+  <div class="container">
+    <p class="section__label mono reveal"><span data-i18n="proc_label">03 — Cómo trabajamos</span></p>
+    <h2 class="section__title reveal" data-i18n="proc_title">Del plano<br>a la planta de producción.</h2>
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step__num mono">/01</span>
+        <h3 data-i18n="s1_t">Escuchamos el proyecto</h3>
+        <p data-i18n="s1_p">Fabricante, tapicero o particular: entendemos qué tiene que hacer tu mueble antes de proponer una pieza.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__num mono">/02</span>
+        <h3 data-i18n="s2_t">Proponemos la solución</h3>
+        <p data-i18n="s2_p">Asesoramiento técnico real: mecanismo, herraje o pie adecuado, con muestras y alternativas de precio.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__num mono">/03</span>
+        <h3 data-i18n="s3_t">Servimos desde stock</h3>
+        <p data-i18n="s3_p">Más de 4.500 m² de almacén en Yecla para que tu línea de producción no se pare nunca.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step__num mono">/04</span>
+        <h3 data-i18n="s4_t">Acompañamos después</h3>
+        <p data-i18n="s4_p">Vídeos de montaje, repuestos y atención postventa. Un mecanismo se compra una vez; el servicio, siempre.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================= CTA CATALOGO ======================= -->
+<section class="cta-band">
+  <div class="container cta-band__inner">
+    <h2 class="cta-band__title reveal">
+      <span data-i18n="cta_t1">El catálogo completo,</span>
+      <em data-i18n="cta_t2">pieza a pieza.</em>
+    </h2>
+    <p class="reveal" data-i18n="cta_p">Pies, mecanismos, herrajes y soluciones para sofás, sillones y descanso — con fichas técnicas y vídeos de cada sistema.</p>
+    <div class="reveal">
+      <a class="btn btn--light" href="https://www.tomas-solutions.com/catalogos" target="_blank" rel="noopener" data-i18n="cta_btn">Descargar catálogo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CONTACTO ======================= -->
+<section class="section section--light" id="contacto">
+  <div class="container contact">
+    <div>
+      <p class="section__label mono reveal"><span data-i18n="con_label">04 — Contacto</span></p>
+      <h2 class="section__title reveal" data-i18n="con_title">Hablemos de<br>tu próximo mueble.</h2>
+      <p class="section__intro reveal" data-i18n="con_p">Tienda física y atención a profesionales y particulares. Ven a vernos o llámanos: te contestará alguien que conoce el producto.</p>
+    </div>
+    <ul class="contact__list">
+      <li class="reveal">
+        <span class="mono contact__key" data-i18n="con_addr_k">Dirección</span>
+        <a href="https://maps.google.com/?q=Tomas+Solutions+Yecla" target="_blank" rel="noopener">C/ Músico Azorín Torregrosa, 4<br>30510 Yecla · Murcia · España</a>
+      </li>
+      <li class="reveal">
+        <span class="mono contact__key" data-i18n="con_tel_k">Teléfono</span>
+        <a href="tel:+34968795456">+34 968 79 54 56</a>
+      </li>
+      <li class="reveal">
+        <span class="mono contact__key" data-i18n="con_mail_k">Email</span>
+        <a href="mailto:ventas@tomas-solutions.com">ventas@tomas-solutions.com</a>
+      </li>
+      <li class="reveal">
+        <span class="mono contact__key" data-i18n="con_web_k">Web actual</span>
+        <a href="https://www.tomas-solutions.com" target="_blank" rel="noopener">tomas-solutions.com</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <p class="footer__big" aria-hidden="true">Tomás Solutions</p>
+    <div class="footer__meta">
+      <p data-i18n="foot_tag">Herrajes, mecanismos y soluciones para el mueble tapizado y el descanso.</p>
+      <p class="mono">© <span id="year"></span> Tomás Solutions SL · Yecla (Murcia) · <span data-i18n="foot_note">Concepto de rediseño web</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
